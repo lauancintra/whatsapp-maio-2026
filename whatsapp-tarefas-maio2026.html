@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarefas WhatsApp — Maio 2026 · Villa Veneza</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F5F1;--surface:#FFFFFF;--surface2:#F0EDE7;
+  --ink:#191714;--dark:#2B2720;--muted:#8A8278;
+  --border:#E3DDD5;--border2:#CCC5BB;
+  --gold:#A87C30;--gold-l:#F3E8CC;--gold-p:#FAF4E8;
+  --wa:#1A7A55;--wa-l:#E4F5EC;--wa-m:#86C9A5;
+  --vip:#5C3591;--vip-l:#EDE5F8;--vip-m:#B49DD6;
+  --s1:#2F6840;--s1-l:#E8F2EB;--s1-m:#8FC4A0;
+  --s2:#1E5A78;--s2-l:#E2EFF6;--s2-m:#80BACE;
+  --s3a:#8A5020;--s3a-l:#F3E8D8;--s3a-m:#C4976A;
+  --s3b:#5C3591;--s3b-l:#EDE5F8;--s3b-m:#B49DD6;
+  --s4:#7A2A24;--s4-l:#F2E5E4;--s4-m:#C9A0A0;
+  --auto:#4A6F2A;--auto-l:#EAF3E2;--auto-m:#99C478;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+
+/* HDR */
+.hdr{background:var(--dark);position:sticky;top:0;z-index:100;box-shadow:0 2px 28px rgba(0,0,0,.25)}
+.hdr-top{padding:1.35rem 2.5rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.06)}
+.brand{font-family:'Fraunces',serif;font-style:italic;font-size:1.4rem;color:var(--gold);letter-spacing:.02em}
+.brand-sep{width:1px;height:16px;background:rgba(255,255,255,.16);margin:0 8px;align-self:center}
+.brand-doc{font-size:.73rem;font-weight:300;color:rgba(255,255,255,.38);letter-spacing:.08em;text-transform:uppercase}
+.hdr-chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:.67rem;font-weight:600;padding:3px 11px;border-radius:20px;letter-spacing:.05em}
+.cg{background:rgba(168,124,48,.14);color:var(--gold);border:1px solid rgba(168,124,48,.24)}
+.cwa{background:rgba(26,122,85,.18);color:#1A7A55;border:1px solid rgba(26,122,85,.28)}
+.cvip{background:rgba(92,53,145,.18);color:var(--vip);border:1px solid rgba(92,53,145,.28)}
+.cdim{background:rgba(255,255,255,.07);color:rgba(255,255,255,.42);border:1px solid rgba(255,255,255,.1)}
+
+/* NAV */
+.nav{display:flex;padding:0 2.5rem;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nbtn{padding:9px 15px;font-size:.72rem;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.33);background:none;border:none;border-bottom:2px solid transparent;cursor:pointer;transition:all .18s;white-space:nowrap;font-family:'Plus Jakarta Sans',sans-serif}
+.nbtn:hover{color:rgba(255,255,255,.68)}
+.nbtn.active{color:var(--gold);border-bottom-color:var(--gold);font-weight:600}
+
+/* MAIN */
+.main{max-width:940px;margin:0 auto;padding:1.75rem 2rem 5rem}
+.panel{display:none;animation:fi .2s ease}
+.panel.active{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* INTRO */
+.intro{background:var(--surface);border:1px solid var(--border);border-radius:0 0 12px 12px;padding:1.4rem 1.75rem;margin-bottom:1.75rem}
+.intro.wa-top{border-top:3px solid var(--wa)}
+.intro.vip-top{border-top:3px solid var(--vip)}
+.intro.gold-top{border-top:3px solid var(--gold)}
+.ititle{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:500;color:var(--ink);margin-bottom:.42rem;line-height:1.25}
+.ibody{font-size:.81rem;color:var(--muted);line-height:1.78}
+.ibody strong{color:var(--dark);font-weight:600}
+
+/* CHANNEL DIVIDER */
+.ch-divider{display:flex;align-items:center;gap:12px;margin:2rem 0 1.25rem}
+.ch-icon{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.ch-wa{background:var(--wa-l);color:var(--wa)}
+.ch-vip{background:var(--vip-l);color:var(--vip)}
+.ch-auto{background:var(--auto-l);color:var(--auto)}
+.ch-title{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:500;color:var(--ink)}
+.ch-sub{font-size:.73rem;color:var(--muted);margin-top:.15rem}
+
+/* SEC */
+.sec{display:flex;align-items:center;gap:8px;margin:1.75rem 0 .8rem}
+.sec-bar{width:4px;height:19px;border-radius:4px;flex-shrink:0}
+.sec-lbl{font-size:.67rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sbadge{font-size:.62rem;font-weight:700;padding:2px 9px;border-radius:20px;letter-spacing:.04em}
+
+/* NOTICE */
+.notice{background:var(--gold-p);border:1px solid rgba(168,124,48,.2);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:.78rem 1.1rem;font-size:.78rem;color:var(--dark);line-height:1.72;margin-bottom:1.2rem}
+.notice strong{color:var(--ink);font-weight:600}
+.notice.alert{background:#FEF2F2;border-left-color:#C0392B}
+.notice.alert strong{color:#96231A}
+.notice.vip-notice{background:var(--vip-l);border-left-color:var(--vip)}
+.notice.vip-notice strong{color:#3D2070}
+.notice.wa-notice{background:var(--wa-l);border-left-color:var(--wa)}
+.notice.wa-notice strong{color:#0F5238}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:9px;margin-bottom:1.5rem}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:.85rem 1rem;text-align:center}
+.sv{font-family:'Fraunces',serif;font-size:1.75rem;color:var(--ink);line-height:1;margin-bottom:.25rem}
+.sl{font-size:.68rem;color:var(--muted);line-height:1.4}
+
+/* TASK CARD */
+.tcard{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:.85rem;overflow:hidden;transition:box-shadow .18s,transform .18s}
+.tcard:hover{box-shadow:0 4px 22px rgba(0,0,0,.07);transform:translateY(-1px)}
+.thead{display:flex;align-items:flex-start;gap:11px;padding:1rem 1.25rem;cursor:pointer;user-select:none}
+.tchk{width:20px;height:20px;border:1.5px solid var(--border2);border-radius:6px;flex-shrink:0;margin-top:2px;cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:center;background:var(--bg)}
+.tchk:hover{border-color:var(--gold)}
+.tchk.done{background:var(--gold);border-color:var(--gold)}
+.tchk.done::after{content:'✓';font-size:11px;color:#fff;font-weight:700}
+.tinfo{flex:1;min-width:0}
+.tmeta{font-size:.67rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:.18rem;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.ttitle{font-size:.91rem;font-weight:600;color:var(--ink);line-height:1.35;margin-bottom:.38rem}
+.tpills{display:flex;gap:4px;flex-wrap:wrap}
+.tarrow{font-size:11px;color:var(--muted);flex-shrink:0;margin-top:4px;transition:transform .18s}
+.tarrow.open{transform:rotate(180deg)}
+.tbody{display:none;padding:0 1.25rem 1.1rem 3.25rem;border-top:1px solid var(--border)}
+.tbody.open{display:block}
+
+/* EB */
+.ebgrid{display:grid;gap:9px;padding-top:.85rem}
+.ebitem{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.72rem .95rem}
+.eblbl{font-size:.63rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:.42rem;display:flex;align-items:center;gap:5px}
+.ebico{font-size:.85rem}
+.ebcont{font-size:.79rem;color:var(--dark);line-height:1.72}
+.ebcont strong{color:var(--ink);font-weight:600}
+.ebcont li{padding-left:.45rem;margin-left:.5rem;margin-bottom:.22rem}
+
+/* COPY WA */
+.wa-msg{background:#E9FEEE;border:1px solid #A8D9B8;border-radius:12px 12px 12px 2px;padding:.85rem 1.05rem;font-size:.81rem;color:#0D3D22;line-height:1.75;font-family:'Plus Jakarta Sans',sans-serif;position:relative;margin-top:.4rem}
+.wa-msg::before{content:'';position:absolute;left:-8px;bottom:0;border:8px solid transparent;border-right-color:#A8D9B8;border-left:0;border-bottom:0}
+.wa-time{font-size:.62rem;color:#6B9B7A;text-align:right;margin-top:.4rem}
+.copy-block{background:#FAFAF6;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;padding:.6rem .88rem;font-size:.78rem;font-style:italic;color:var(--dark);line-height:1.65;margin-top:.38rem}
+
+/* PILLS */
+.pill{display:inline-block;font-size:.63rem;font-weight:600;padding:2px 9px;border-radius:20px;letter-spacing:.03em}
+.pwa{background:var(--wa-l);color:var(--wa);border:1px solid var(--wa-m)}
+.pvip{background:var(--vip-l);color:var(--vip);border:1px solid var(--vip-m)}
+.pauto{background:var(--auto-l);color:var(--auto);border:1px solid var(--auto-m)}
+.ps1{background:var(--s1-l);color:var(--s1);border:1px solid var(--s1-m)}
+.ps2{background:var(--s2-l);color:var(--s2);border:1px solid var(--s2-m)}
+.ps3a{background:var(--s3a-l);color:var(--s3a);border:1px solid var(--s3a-m)}
+.ps3b{background:var(--s3b-l);color:var(--s3b);border:1px solid var(--s3b-m)}
+.ps4{background:var(--s4-l);color:var(--s4);border:1px solid var(--s4-m)}
+.pgold{background:var(--gold-l);color:#7A5A18;border:1px solid rgba(168,124,48,.3)}
+.pgray{background:#F0EDE7;color:#6A6258;border:1px solid #D0C8BC}
+.pred{background:#FEF0EF;color:#B52C1E;border:1px solid #F4BFBB}
+
+/* TBADGE */
+.tbadge{display:inline-flex;align-items:center;gap:3px;font-size:.67rem;font-weight:700;color:var(--gold);background:var(--gold-l);border:1px solid rgba(168,124,48,.22);border-radius:5px;padding:2px 8px;letter-spacing:.04em}
+
+/* WEEK STRIP */
+.wstrip{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.wbanner{display:flex;align-items:flex-start;gap:11px;padding:1rem 1.2rem}
+.wline{width:5px;min-height:36px;border-radius:4px;flex-shrink:0;align-self:stretch}
+.wtitle{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:500;color:var(--ink);margin-bottom:.17rem}
+.wsub{font-size:.73rem;color:var(--muted);line-height:1.5}
+.wpills{display:flex;flex-wrap:wrap;gap:5px;padding:0 1.2rem .85rem 2.45rem}
+.pbar{height:3px;background:var(--border)}
+.pfill{height:100%;background:linear-gradient(90deg,var(--gold),#D4A857);transition:width .4s}
+.plbl{font-size:.66rem;color:var(--muted);padding:.42rem 1.2rem;display:flex;justify-content:space-between}
+.plbl span:last-child{font-weight:700;color:var(--gold)}
+
+/* CAMADA BLOCK */
+.camadas{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:.85rem}
+.camada-item{background:var(--bg);border:1px solid var(--border);border-radius:7px;padding:.6rem .85rem}
+.camada-label{font-size:.6rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:.22rem}
+.camada-val{font-size:.78rem;color:var(--dark);font-weight:500}
+
+/* AUTO CARD */
+.auto-card{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--auto);border-radius:0 12px 12px 0;padding:1.1rem 1.25rem;margin-bottom:.85rem}
+.auto-title{font-size:.91rem;font-weight:600;color:var(--ink);margin-bottom:.3rem}
+.auto-sub{font-size:.74rem;color:var(--muted);margin-bottom:.75rem}
+.auto-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.auto-step{background:var(--bg);border:1px solid var(--border);border-radius:7px;padding:.65rem .85rem}
+.auto-step-lbl{font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.auto-step-val{font-size:.78rem;color:var(--dark);line-height:1.6}
+
+/* RULE */
+.rule-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.1rem 1.25rem;margin-bottom:.75rem;display:flex;gap:12px}
+.rule-num{font-family:'Fraunces',serif;font-size:1.7rem;color:var(--gold);line-height:1;flex-shrink:0;min-width:26px;margin-top:1px}
+.rule-title{font-size:.86rem;font-weight:700;color:var(--ink);margin-bottom:.27rem}
+.rule-body{font-size:.76rem;color:var(--muted);line-height:1.65}
+.rule-body strong{color:var(--dark);font-weight:600}
+
+/* SUMMARY TABLE */
+.stbl{width:100%;border-collapse:collapse;font-size:.77rem}
+.stbl th{font-size:.63rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding:7px 10px;background:var(--surface2);border-bottom:1px solid var(--border);text-align:left;white-space:nowrap}
+.stbl td{padding:8px 10px;border-bottom:1px solid var(--border);color:var(--dark);vertical-align:top;line-height:1.55}
+.stbl tr:last-child td{border-bottom:none}
+.stbl tbody tr:hover td{background:#FAF7F2}
+
+.footer{text-align:center;padding:2rem;font-size:.7rem;color:var(--muted);border-top:1px solid var(--border);margin-top:2rem}
+
+@media(max-width:640px){
+  .hdr-top{padding:1.1rem 1.25rem}
+  .nav{padding:0 1.25rem}
+  .main{padding:1.2rem 1rem 4rem}
+  .tbody{padding-left:1.2rem}
+  .camadas{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div class="hdr-top">
+    <div style="display:flex;align-items:baseline;gap:8px">
+      <span class="brand">Villa Veneza</span>
+      <div class="brand-sep"></div>
+      <span class="brand-doc">WhatsApp — Maio 2026</span>
+    </div>
+    <div class="hdr-chips">
+      <span class="chip cwa">📱 Martz — 13 Campanhas</span>
+      <span class="chip cvip">👑 Grupo VIP — 24 Mensagens</span>
+      <span class="chip cdim">CRM Manager</span>
+    </div>
+  </div>
+  <div class="nav">
+    <button class="nbtn active" onclick="showTab('visao',this)">Visão Geral</button>
+    <button class="nbtn" onclick="showTab('martz-s1',this)">Martz · S1 Mães</button>
+    <button class="nbtn" onclick="showTab('martz-s2',this)">Martz · S2 Reativ.</button>
+    <button class="nbtn" onclick="showTab('martz-s3',this)">Martz · S3 PIX+Blusas</button>
+    <button class="nbtn" onclick="showTab('martz-s4',this)">Martz · S4 Calças</button>
+    <button class="nbtn" onclick="showTab('martz-auto',this)">Martz · Automações</button>
+    <button class="nbtn" onclick="showTab('vip-s1',this)">VIP · S1 Mães</button>
+    <button class="nbtn" onclick="showTab('vip-s2',this)">VIP · S2 Reativ.</button>
+    <button class="nbtn" onclick="showTab('vip-s3',this)">VIP · S3 PIX+Blusas</button>
+    <button class="nbtn" onclick="showTab('vip-s4',this)">VIP · S4 Calças</button>
+    <button class="nbtn" onclick="showTab('regras',this)">Regras</button>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- ═══ VISÃO GERAL ═══ -->
+<div id="panel-visao" class="panel active">
+
+  <div class="intro gold-top">
+    <div class="ititle">WhatsApp · Maio 2026 — Dois canais, um propósito</div>
+    <div class="ibody">Este documento cobre os dois canais de WhatsApp da Villa Veneza para maio. <strong>Martz (API oficial Meta):</strong> campanhas pontuais segmentadas — mensagens 1 a 1 para a base. <strong>Grupo VIP:</strong> relacionamento, aquecimento e conversão com o grupo de clientes recorrentes. Os dois canais são coordenados — mesma semana, narrativas complementares.</div>
+  </div>
+
+  <div class="notice"><strong>Diferença crítica entre os canais:</strong> O Martz envia mensagens individuais para segmentos da base (como um e-mail via WhatsApp). O Grupo VIP é uma conversa coletiva — o tom é mais próximo, mais conversacional, nunca parece broadcast. Nunca usar o mesmo copy nos dois canais.</div>
+
+  <div class="stats">
+    <div class="stat"><div class="sv">13</div><div class="sl">Campanhas Martz</div></div>
+    <div class="stat"><div class="sv">3</div><div class="sl">Automações ativas</div></div>
+    <div class="stat"><div class="sv">24</div><div class="sl">Mensagens Grupo VIP</div></div>
+    <div class="stat"><div class="sv">5</div><div class="sl">Semanas cobertas</div></div>
+    <div class="stat"><div class="sv">6</div><div class="sl">Segmentos distintos</div></div>
+    <div class="stat"><div class="sv">9</div><div class="sl">Camadas por msg VIP</div></div>
+  </div>
+
+  <div class="ch-divider">
+    <div class="ch-icon ch-wa">📱</div>
+    <div><div class="ch-title">Canal 1 — Martz (API Meta)</div><div class="ch-sub">Campanhas pontuais segmentadas · Mensagem individual para a base · Alta taxa de entrega</div></div>
+  </div>
+
+  <div style="overflow-x:auto;border-radius:10px;border:1px solid var(--border);margin-bottom:1.75rem">
+  <table class="stbl" style="min-width:660px">
+    <thead><tr><th>#</th><th>Data/Hora</th><th>Segmento</th><th>Campanha</th><th>Semana</th><th>✓</th></tr></thead>
+    <tbody>
+      <tr><td><strong>01</strong></td><td><span class="tbadge">01/05 · 20h</span></td><td>Compradores 30–90d</td><td>Lançamento Kits Mães — base VIP</td><td><span class="pill ps1">S1</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>02</strong></td><td><span class="tbadge">04/05 · 19h</span></td><td>Leads e novos clientes</td><td>Kits Mães — sacola como diferencial</td><td><span class="pill ps1">S1</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>03</strong></td><td><span class="tbadge">06/05 · 10h</span></td><td>Compradores Sul/SE</td><td>SEDEX Grátis — urgência logística</td><td><span class="pill ps1">S1</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>04</strong></td><td><span class="tbadge">09/05 · 19h</span></td><td>Base ativa não convertida</td><td>Last call Dia das Mães</td><td><span class="pill ps1">S1</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>05</strong></td><td><span class="tbadge">11/05 · 19h</span></td><td>Inativos 60–120d</td><td>Reativação D0 — saudade</td><td><span class="pill ps2">S2</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>06</strong></td><td><span class="tbadge">13/05 · 19h</span></td><td>Inativos não respondeu D0</td><td>Reativação D2 — frete grátis revelado</td><td><span class="pill ps2">S2</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>07</strong></td><td><span class="tbadge">15/05 · 12h</span></td><td>Inativos não convertidos</td><td>Reativação D4 — last call</td><td><span class="pill ps2">S2</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>08</strong></td><td><span class="tbadge">16/05 · 20h</span></td><td>Base ativa 90d</td><td>Pré-aquecimento PIX Day</td><td><span class="pill ps3a">S3A</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>09</strong></td><td><span class="tbadge">17/05 · 9h</span></td><td>Base ativa</td><td>PIX Day — abertura</td><td><span class="pill ps3a">S3A</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>10</strong></td><td><span class="tbadge">19/05 · 12h</span></td><td>Não convertidos S3A</td><td>PIX Day — last call</td><td><span class="pill ps3a">S3A</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>11</strong></td><td><span class="tbadge">22/05 · 19h</span></td><td>Base ativa 0–90d</td><td>Lançamento Kits Blusas</td><td><span class="pill ps3b">S3B</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>12</strong></td><td><span class="tbadge">26/05 · 19h</span></td><td>Compradores de calças</td><td>Kits Calças — condição especial</td><td><span class="pill ps4">S4</span></td><td><input type="checkbox"></td></tr>
+      <tr><td><strong>13</strong></td><td><span class="tbadge">27/05 · 12h</span></td><td>Não convertidos S4</td><td>Kits Calças — last call</td><td><span class="pill ps4">S4</span></td><td><input type="checkbox"></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="ch-divider">
+    <div class="ch-icon ch-vip">👑</div>
+    <div><div class="ch-title">Canal 2 — Grupo VIP</div><div class="ch-sub">24 mensagens no mês · ~5–6 por semana · Tom conversacional, nunca broadcast · 9 camadas por mensagem</div></div>
+  </div>
+
+  <div class="notice vip-notice"><strong>Regra de ouro do Grupo VIP:</strong> Cada mensagem precisa ter um papel definido. Nunca disparar sem saber se é aquecimento, relacionamento, prova social, objeção ou conversão. A sequência importa — mensagem de oferta sempre precedida de pelo menos 2 de aquecimento.</div>
+
+  <div style="overflow-x:auto;border-radius:10px;border:1px solid var(--border)">
+  <table class="stbl" style="min-width:540px">
+    <thead><tr><th>Semana</th><th>Qtd</th><th>Distribuição de intenção</th><th>Foco</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pill ps1">S1 · 01–10/05</span></td><td>8</td><td>3 relacionamento · 3 conversão · 2 prova social</td><td>Kits + sacola + SEDEX urgência</td></tr>
+      <tr><td><span class="pill ps2">S2 · 11–15/05</span></td><td>4</td><td>2 relacionamento · 1 educação · 1 prova social</td><td>Novidades + reconexão</td></tr>
+      <tr><td><span class="pill ps3a">S3A · 16–19/05</span></td><td>4</td><td>1 aquecimento · 2 conversão · 1 urgência</td><td>PIX Day</td></tr>
+      <tr><td><span class="pill ps3b">S3B · 20–25/05</span></td><td>5</td><td>2 teaser · 1 lançamento · 2 produto foco</td><td>Kits Blusas</td></tr>
+      <tr><td><span class="pill ps4">S4 · 25–27/05</span></td><td>3</td><td>1 abertura · 1 prova · 1 urgência</td><td>Kits Calças</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+</div>
+
+<!-- ═══ MARTZ S1 ═══ -->
+<div id="panel-martz-s1" class="panel">
+  <div class="intro wa-top">
+    <div class="ititle">Martz · Semana 1 · 01 a 09/05 · Dia das Mães · 4 campanhas</div>
+    <div class="ibody">Todas as mensagens desta semana usam copy direto e personalizado com <strong>[Nome]</strong>. Confirmar que o campo de personalização está ativo na Martz antes de disparar. A campanha 03 requer segmentação por CEP — validar disponibilidade na plataforma.</div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s1)"></div><span class="sec-lbl">Campanha 01 de 04</span><span class="sbadge" style="background:var(--s1-l);color:var(--s1);border:1px solid var(--s1-m)">01/05 · 20h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">01/05 · 20h</span><span class="pill ps1">Comercial</span><span class="pill pgold">Lançamento</span></div>
+        <div class="ttitle">Kits Dia das Mães — primeiro contato com a base quente</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill ps1">Compradores 30–90d</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Compradores dos últimos 30 a 90 dias.</strong> Esse é o segmento mais responsivo — já compraram recentemente e têm relação ativa com a marca. Excluir quem está em fluxo de carrinho abandonado ativo.</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy da mensagem</div>
+          <div class="wa-msg">[Nome], preparamos algo especial que nunca fizemos antes na Villa Veneza 🎁<br><br>Kit Dia das Mães — calça + blusa em linho, sacola de presente elegante e frete grátis pra você.<br><br>Ela merece usar todo dia, não só no domingo.<br><br>Garante o seu agora ↗ [LINK DO KIT]<div class="wa-time">20:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">⚠️</span>Antes de disparar</div><div class="ebcont"><ul><li>URL do kit ativa no Shoppub</li><li>Campo [Nome] mapeado na Martz</li><li>Horário: 20h — janela de maior leitura noturna</li><li>Não disparar para quem já tem mensagem de carrinho abandonado em aberto</li></ul></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s1)"></div><span class="sec-lbl">Campanha 02 de 04</span><span class="sbadge" style="background:var(--s1-l);color:var(--s1);border:1px solid var(--s1-m)">04/05 · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">04/05 · 19h</span><span class="pill ps1">Aquisição</span></div>
+        <div class="ttitle">Kits Mães para novos clientes — sacola de presente como diferencial</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill pgray">Leads e novos clientes</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Leads cadastrados que ainda não compraram + clientes com primeira compra nos últimos 30 dias.</strong> Para este segmento, o foco é na sacola de presente (não no kit especificamente), pois é um diferencial de aquisição.</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy da mensagem</div>
+          <div class="wa-msg">Qualquer compra na semana do Dia das Mães já vem embalada para presentear, sem custo extra 🛍️<br><br>Sacola elegante da Villa Veneza — pronta para surpreender.<br><br>Escolhe a peça favorita dela e ela chega pronta para ser o presente perfeito ↗ [LINK LOJA]<div class="wa-time">19:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">📌</span>Nota de copy</div><div class="ebcont">Para novos clientes, não mencionar os kits especificamente — focar na sacola como benefício universal de qualquer compra na semana. Isso reduz a barreira de entrada.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s1)"></div><span class="sec-lbl">Campanha 03 de 04</span><span class="sbadge" style="background:#FEF0EF;color:#B52C1E;border:1px solid #F4BFBB">06/05 · 10h — SEDEX Grátis</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">06/05 · 10h</span><span class="pill pred">Urgência logística</span><span class="pill pgray">Sul/SE</span></div>
+        <div class="ttitle">SEDEX Grátis para Sul e Sudeste — pedido chega antes do domingo</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill pred">Compradores Sul e Sudeste</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Clientes com endereço cadastrado nos estados:</strong> SP, RJ, MG, ES, PR, SC, RS. Verificar se a Martz permite filtro por CEP ou estado de entrega. Se não for possível segmentar, disparar para toda a base com o texto adaptado. <strong>Confirmar antes de 05/05.</strong></div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy da mensagem</div>
+          <div class="wa-msg">[Nome], você mora no Sul ou Sudeste? ✅<br><br>Até sexta, o Sedex é por nossa conta — e o pedido chega antes do Dia das Mães com garantia.<br><br>Hoje é um dos melhores dias para garantir o kit 🚚<br><br>↗ [LINK DO KIT]<div class="wa-time">10:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">⚠️</span>Importante</div><div class="ebcont"><strong>SEDEX grátis válido apenas 06, 07 e 08/05.</strong> Confirmar prazos reais de entrega por estado com a equipe de operações antes de disparar. Não prometer prazo sem confirmação.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s1)"></div><span class="sec-lbl">Campanha 04 de 04</span><span class="sbadge" style="background:#FEF0EF;color:#B52C1E;border:1px solid #F4BFBB">09/05 · 19h — LAST CALL</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">09/05 · 19h</span><span class="pill pred">Last Call</span></div>
+        <div class="ttitle">Última chance — encerra meia-noite, kit com sacola e frete grátis</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill pred">Base ativa não convertida S1</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Recebeu campanhas 01, 02 ou 03 mas não comprou.</strong> Excluir quem já converteu nesta semana.</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy da mensagem</div>
+          <div class="wa-msg">[Nome], amanhã é o dia 💐<br><br>Ainda dá tempo — kits com sacola de presente e frete grátis. Mas hoje à meia-noite a condição especial se encerra.<br><br>Garanta agora com PIX e a entrega chega ainda hoje ⚡<br><br>↗ [LINK DO KIT]<div class="wa-time">19:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">📌</span>PIX em destaque</div><div class="ebcont">Destacar que pagamento via PIX confirma na hora (D+0). Isso é especialmente relevante para quem quer garantir a entrega antes do Dia das Mães.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MARTZ S2 ═══ -->
+<div id="panel-martz-s2" class="panel">
+  <div class="intro wa-top">
+    <div class="ititle">Martz · Semana 2 · 11 a 15/05 · Reativação · 3 campanhas</div>
+    <div class="ibody">Régua de reativação em 3 disparos (D0, D2, D4). O <strong>D0 não revela a oferta</strong> — é de saudade e curiosidade. O D2 revela o frete grátis. O D4 é o last call. <strong>Não pular etapas:</strong> a sequência de aquecimento antes da oferta é o que diferencia essa régua de um spam.</div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s2)"></div><span class="sec-lbl">Campanha 05 — Reativação D0</span><span class="sbadge" style="background:var(--s2-l);color:var(--s2);border:1px solid var(--s2-m)">11/05 · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">11/05 · 19h</span><span class="pill ps2">Reativação D0</span><span class="pill pgray">Saudade — sem oferta</span></div>
+        <div class="ttitle">Primeiro contato de reativação — não revelar o frete grátis ainda</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill ps2">Inativos 60–120d</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Clientes com última compra entre 60 e 120 dias atrás.</strong> Prioridade 1: 60–90 dias (maior responsividade). Excluir quem está em qualquer automação ativa.</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy da mensagem</div>
+          <div class="wa-msg">Oi [Nome] 🌿<br><br>A Villa sentiu sua falta. Tem novidades novas que você ainda não viu — e uma condição especial esperando por você essa semana.<br><br>Nada de condição complicada, só clicar e escolher ↗ [LINK NOVIDADES]<div class="wa-time">19:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">⚠️</span>Regra crítica</div><div class="ebcont"><strong>Não mencionar o frete grátis aqui.</strong> A surpresa da oferta no D2 gera mais conversão do que revelar tudo no primeiro contato. O D0 planta curiosidade — o D2 entrega o benefício.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s2)"></div><span class="sec-lbl">Campanha 06 — Reativação D2</span><span class="sbadge" style="background:var(--s2-l);color:var(--s2);border:1px solid var(--s2-m)">13/05 · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">13/05 · 19h</span><span class="pill ps2">Reativação D2</span><span class="pill pgold">Frete grátis revelado</span></div>
+        <div class="ttitle">Revelar o frete grátis sem mínimo — principal motivador de retorno</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill pred">Não respondeu/abriu D0</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Recebeu campanha 05 mas não clicou.</strong> Se a Martz não permitir esse filtro, disparar para todo o segmento inativo e controlar pela exclusão de quem respondeu.</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy da mensagem</div>
+          <div class="wa-msg">[Nome], não sei se você viu — mas tem frete grátis sem mínimo esperando por você essa semana 🌸<br><br>Qualquer peça, qualquer valor — frete por nossa conta.<br><br>Aproveita antes de sexta ↗ [LINK LOJA]<div class="wa-time">19:00 ✓✓</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s2)"></div><span class="sec-lbl">Campanha 07 — Reativação D4</span><span class="sbadge" style="background:#FEF0EF;color:#B52C1E;border:1px solid #F4BFBB">15/05 · 12h — Last Call</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">15/05 · 12h</span><span class="pill pred">Reativação D4 — Last Call</span></div>
+        <div class="ttitle">Última mensagem da régua — encerra hoje</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill pred">Não convertidos após D0 e D2</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Recebeu D0 e D2 mas não clicou ou comprou.</strong> Este é o último contato da régua — quem não responder aqui sai do fluxo e vai para o segmento de inativos profundos (120–180d).</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy da mensagem</div>
+          <div class="wa-msg">[Nome], hoje é o último dia do frete grátis sem mínimo 👋<br><br>Depois volta ao normal. Só queria avisar antes de fechar — vai lá dar uma olhadinha ↗ [LINK LOJA]<div class="wa-time">12:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">📌</span>Tom</div><div class="ebcont">Tom de aviso amigo, não de pressão. "Só queria avisar" — esse tom reduz a sensação de broadcast e aumenta a taxa de clique por parecer uma mensagem pessoal.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MARTZ S3 ═══ -->
+<div id="panel-martz-s3" class="panel">
+  <div class="intro wa-top">
+    <div class="ititle">Martz · S3A PIX Day + S3B Kits Blusas · 4 campanhas</div>
+    <div class="ibody">Duas campanhas distintas nesta fase. <strong>PIX Day (16–19/05):</strong> pré-aquecimento + abertura + last call. <strong>Kits Blusas (22/05):</strong> lançamento para a base ativa após revelação nas redes sociais. Confirmar o benefício exato do PIX Day com a equipe antes de agendar campanha 09.</div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s3a)"></div><span class="sec-lbl">Campanha 08 — Pré-aquecimento PIX</span><span class="sbadge" style="background:var(--s3a-l);color:var(--s3a);border:1px solid var(--s3a-m)">16/05 · 20h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">16/05 · 20h</span><span class="pill ps3a">Pré-aquecimento</span></div>
+        <div class="ttitle">Teaser do PIX Day — "amanhã tem algo exclusivo"</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill ps3a">Base ativa 90d</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy</div>
+          <div class="wa-msg">[Nome], amanhã a Villa tem algo especial só para quem paga com PIX 💳<br><br>Sério — você vai querer saber. Deixa o número salvo aqui que a gente avisa quando abrir ↗<div class="wa-time">20:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">📌</span>Objetivo</div><div class="ebcont">Gerar expectativa. Não revelar a oferta — apenas plantar curiosidade para o disparo de amanhã. Aumenta a taxa de abertura da campanha 09.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s3a)"></div><span class="sec-lbl">Campanha 09 — PIX Day Abertura</span><span class="sbadge" style="background:var(--s3a-l);color:var(--s3a);border:1px solid var(--s3a-m)">17/05 · 9h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">17/05 · 9h</span><span class="pill ps3a">PIX Day — Abertura</span></div>
+        <div class="ttitle">PIX Day abriu — condição exclusiva por 3 dias</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill ps3a">Base ativa</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy — confirmar [benefício] antes de disparar</div>
+          <div class="wa-msg">[Nome], o Dia do PIX abriu agora ⚡<br><br>Condição exclusiva por 3 dias para quem pagar com PIX: [BENEFÍCIO DO PIX DAY — confirmar com equipe]<br><br>PIX confirma na hora, entrega mais rápida, pedido garantido.<br><br>Vem garantir ↗ [LINK]<div class="wa-time">09:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">⚠️</span>Placeholder obrigatório</div><div class="ebcont"><strong>Substituir [BENEFÍCIO DO PIX DAY] pelo benefício real antes de agendar.</strong> Nunca disparar mensagem com placeholder visível. Confirmar a condição com a equipe com pelo menos 1 dia de antecedência.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s3a)"></div><span class="sec-lbl">Campanha 10 — PIX Day Last Call</span><span class="sbadge" style="background:#FEF0EF;color:#B52C1E;border:1px solid #F4BFBB">19/05 · 12h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">19/05 · 12h</span><span class="pill pred">PIX Day — Last Call</span></div>
+        <div class="ttitle">Último dia do PIX Day — encerra meia-noite</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill pred">Não convertidos S3A</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy</div>
+          <div class="wa-msg">[Nome], hoje é o último dia do Dia do PIX 🔔<br><br>Meia-noite encerra. Compra com PIX agora e o pedido confirma na hora ⚡<br><br>↗ [LINK]<div class="wa-time">12:00 ✓✓</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s3b)"></div><span class="sec-lbl">Campanha 11 — Lançamento Kits Blusas</span><span class="sbadge" style="background:var(--s3b-l);color:var(--s3b);border:1px solid var(--s3b-m)">22/05 · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">22/05 · 19h</span><span class="pill ps3b">Lançamento</span></div>
+        <div class="ttitle">Kits Blusas — lançamento exclusivo para a base</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill ps3b">Base ativa 0–90d</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">⚠️</span>Só disparar após revelação nas redes</div><div class="ebcont">Este disparo só deve ser feito <strong>após a revelação oficial dos Kits Blusas nas redes sociais em 21/05</strong>. Confirmar que o produto está disponível no Shoppub antes de enviar.</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy</div>
+          <div class="wa-msg">[Nome], acabou de chegar uma novidade que não tínhamos antes 🆕<br><br>Kits exclusivos de blusa Villa Veneza — duas peças com cara de coleção, preço de kit.<br><br>Lançamento exclusivo para a nossa base agora ↗ [LINK KITS BLUSAS]<div class="wa-time">19:00 ✓✓</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MARTZ S4 ═══ -->
+<div id="panel-martz-s4" class="panel">
+  <div class="intro wa-top">
+    <div class="ititle">Martz · Semana 4 · 25 a 27/05 · Kits Calças · 2 campanhas</div>
+    <div class="ibody">Campanha curta de fechamento de mês. <strong>Nunca usar as palavras promoção, liquidação ou desconto.</strong> O kit tem condição especial — a narrativa é de curadoria e fechamento, não de promoção. Confirmar os kits disponíveis e a condição exata antes de agendar.</div>
+  </div>
+
+  <div class="notice alert"><strong>Tom obrigatório:</strong> Kit curado · Condição especial de fechamento · Combinação selecionada. Palavras proibidas: promoção, liquidação, desconto, queima, saldão.</div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s4)"></div><span class="sec-lbl">Campanha 12 — Kits Calças Abertura</span><span class="sbadge" style="background:var(--s4-l);color:var(--s4);border:1px solid var(--s4-m)">26/05 · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">26/05 · 19h</span><span class="pill ps4">Comercial</span></div>
+        <div class="ttitle">Kits de Calças — condição especial de fechamento de mês</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill ps4">Compradores de calças</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">👥</span>Segmento</div><div class="ebcont"><strong>Clientes com histórico de compra de calças.</strong> Se não for possível filtrar por SKU/categoria na Martz, disparar para toda a base engajada.</div></div>
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy</div>
+          <div class="wa-msg">[Nome], essa semana tem kits de calças selecionados com uma condição especial de fechamento 🔖<br><br>A gente curou as melhores combinações de cores — duas calças que combinam, por um preço menor juntas.<br><br>Só até 27/05 ↗ [LINK KITS CALÇAS]<div class="wa-time">19:00 ✓✓</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec"><div class="sec-bar" style="background:var(--s4)"></div><span class="sec-lbl">Campanha 13 — Kits Calças Last Call</span><span class="sbadge" style="background:#FEF0EF;color:#B52C1E;border:1px solid #F4BFBB">27/05 · 12h — ÚLTIMO DIA</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">27/05 · 12h</span><span class="pill pred">Last Call</span></div>
+        <div class="ttitle">Último dia — condição encerra hoje</div>
+        <div class="tpills"><span class="pill pwa">Martz</span><span class="pill pred">Não convertidos campanha 12</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Copy</div>
+          <div class="wa-msg">[Nome], amanhã o kit volta ao preço normal 👋<br><br>Hoje é o último dia da condição especial de fechamento. Garanta o seu ainda hoje ↗ [LINK]<div class="wa-time">12:00 ✓✓</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ AUTOMAÇÕES MARTZ ═══ -->
+<div id="panel-martz-auto" class="panel">
+  <div class="intro wa-top">
+    <div class="ititle">Martz · Automações sempre ativas</div>
+    <div class="ibody">Estas três automações devem estar <strong>ativas e funcionando antes de 01/05</strong>. São fluxos contínuos — não precisam de disparo manual, mas precisam ser revisadas e ativadas com antecedência. Verificar o status de cada uma na Martz antes do início do mês.</div>
+  </div>
+
+  <div class="notice wa-notice"><strong>Prioridade máxima antes de maio começar:</strong> Se apenas uma automação puder ser ativada, priorizar o carrinho abandonado — é a que tem maior ROI imediato e estava com 85% das campanhas inativas em abril.</div>
+
+  <div class="auto-card">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:.3rem">
+      <span class="pill pauto">Automação 01</span><span class="pill pgold">ROI mais alto</span>
+    </div>
+    <div class="auto-title">Carrinho Abandonado — Sequência de 3 mensagens</div>
+    <div class="auto-sub">Gatilho: produto adicionado ao carrinho mas pedido não finalizado · Janela: 2h, 24h e 48h</div>
+    <div class="auto-grid">
+      <div class="auto-step">
+        <div class="auto-step-lbl">D0 — 2 horas após</div>
+        <div class="auto-step-val">
+          <div class="wa-msg" style="font-size:.75rem;padding:.6rem .8rem">[Nome], esqueceu alguma coisa? 🛍️<br>Sua [peça] ainda está no carrinho. ↗ [LINK CARRINHO]<div class="wa-time" style="font-size:.58rem">✓✓</div></div>
+        </div>
+      </div>
+      <div class="auto-step">
+        <div class="auto-step-lbl">D1 — 24 horas após</div>
+        <div class="auto-step-val">
+          <div class="wa-msg" style="font-size:.75rem;padding:.6rem .8rem">[Nome], sua [peça] ainda está esperando por você 🌿<br>Garanta antes que acabe ↗ [LINK]<div class="wa-time" style="font-size:.58rem">✓✓</div></div>
+        </div>
+      </div>
+      <div class="auto-step">
+        <div class="auto-step-lbl">D2 — 48 horas após</div>
+        <div class="auto-step-val">
+          <div class="wa-msg" style="font-size:.75rem;padding:.6rem .8rem">Última chance, [Nome] — frete grátis pra você fechar agora 💌<br>↗ [LINK CARRINHO]<div class="wa-time" style="font-size:.58rem">✓✓</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="auto-card">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:.3rem">
+      <span class="pill pauto">Automação 02</span>
+    </div>
+    <div class="auto-title">Aniversariante do Dia — D-3 teaser + D0 oferta</div>
+    <div class="auto-sub">Gatilho: data de aniversário cadastrada · Disparo automático no dia correto</div>
+    <div class="auto-grid">
+      <div class="auto-step">
+        <div class="auto-step-lbl">D-3 — Teaser</div>
+        <div class="auto-step-val">
+          <div class="wa-msg" style="font-size:.75rem;padding:.6rem .8rem">[Nome], tem uma surpresa chegando no seu dia especial 🎁<br>Fica de olho aqui.<div class="wa-time" style="font-size:.58rem">✓✓</div></div>
+        </div>
+      </div>
+      <div class="auto-step">
+        <div class="auto-step-lbl">D0 — Oferta do dia</div>
+        <div class="auto-step-val">
+          <div class="wa-msg" style="font-size:.75rem;padding:.6rem .8rem">Feliz aniversário, [Nome]! 🎂<br>Hoje a Villa tem um mimo exclusivo do seu dia — só hoje.<br>↗ [LINK OFERTA ANIVERSÁRIO]<div class="wa-time" style="font-size:.58rem">✓✓</div></div>
+        </div>
+      </div>
+      <div class="auto-step">
+        <div class="auto-step-lbl">Configuração</div>
+        <div class="auto-step-val">Verificar se o campo de data de aniversário está preenchido na base. Configurar supressão para quem já está em outra régua ativa.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="auto-card">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:.3rem">
+      <span class="pill pauto">Automação 03</span>
+    </div>
+    <div class="auto-title">Pós-compra D7 — Incentivo de recompra</div>
+    <div class="auto-sub">Gatilho: 7 dias após pedido confirmado · Um único disparo por compra</div>
+    <div class="auto-grid">
+      <div class="auto-step">
+        <div class="auto-step-lbl">D7 — Recompra</div>
+        <div class="auto-step-val">
+          <div class="wa-msg" style="font-size:.75rem;padding:.6rem .8rem">Sua [peça] ficou linda em você, [Nome] 🌿<br>Temos uma novidade que vai combinar perfeitamente.<br>↗ [LINK RECOMENDAÇÃO]<div class="wa-time" style="font-size:.58rem">✓✓</div></div>
+        </div>
+      </div>
+      <div class="auto-step">
+        <div class="auto-step-lbl">Configuração</div>
+        <div class="auto-step-val">Personalização do campo [peça] com o produto comprado — verificar se a Martz suporta variável de produto do pedido. Se não, usar "suas peças novas" como alternativa.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ VIP S1 ═══ -->
+<div id="panel-vip-s1" class="panel">
+  <div class="intro vip-top">
+    <div class="ititle">Grupo VIP · Semana 1 · 01 a 10/05 · Dia das Mães · 8 mensagens</div>
+    <div class="ibody">Semana mais intensa do mês. Distribuição: <strong>3 de relacionamento</strong> (aproximação + bastidores) → <strong>3 de conversão</strong> (kits + SEDEX + last call) → <strong>2 de prova social</strong>. A regra de intercalação é obrigatória: nunca duas mensagens de conversão consecutivas.</div>
+  </div>
+
+  <div class="notice vip-notice"><strong>Regra de ouro do VIP esta semana:</strong> Não abrir a semana com oferta. A primeira mensagem de segunda-feira deve ser de relacionamento ou bastidores. A oferta entra na terça ou quarta, quando o grupo já está aquecido.</div>
+
+  <!-- MSG 01 VIP -->
+  <div class="sec"><div class="sec-bar" style="background:var(--vip)"></div><span class="sec-lbl">Mensagem VIP 01</span><span class="sbadge" style="background:var(--vip-l);color:var(--vip);border:1px solid var(--vip-m)">01/05 Sex · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">01/05 · 19h</span><span class="pill pvip">Bastidores</span><span class="pill pgray">Relacionamento</span></div>
+        <div class="ttitle">Apresentação do lançamento — bastidores do kit inédito</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span><span class="pill pgold">Exclusividade</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="camadas">
+        <div class="camada-item"><div class="camada-label">Tema</div><div class="camada-val">Bastidores</div></div>
+        <div class="camada-item"><div class="camada-label">Tipo</div><div class="camada-val">Mini história — criação do produto</div></div>
+        <div class="camada-item"><div class="camada-label">Persona</div><div class="camada-val">Aspiracional + Recorrente</div></div>
+        <div class="camada-item"><div class="camada-label">Pilar</div><div class="camada-val">Exclusividade (vocês são os primeiros)</div></div>
+        <div class="camada-item"><div class="camada-label">Objetivo</div><div class="camada-val">Gerar proximidade e curiosidade antes da oferta</div></div>
+        <div class="camada-item"><div class="camada-label">Mídia</div><div class="camada-val">Foto dos dois kits lado a lado ou vídeo curto</div></div>
+      </div>
+      <div class="ebitem" style="margin-top:8px"><div class="eblbl"><span class="ebico">💬</span>Mensagem formatada para WhatsApp</div>
+        <div class="wa-msg">Esse kit não existia na Villa Veneza até semana passada.<br><br>A gente sempre vendia peças separadas. Mas a pergunta que mais chegava era: "vocês têm blusa que combina com essa calça?"<br><br>Então a gente criou. 🌿<br><br>Dois kits em linho — cada um com blusa + calça + sacola de presente inclusa. Inédito aqui.<br><br>Vocês do VIP estão sendo as primeiras a ver. 👀<div class="wa-time">19:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MSG 02 VIP -->
+  <div class="sec"><div class="sec-bar" style="background:var(--vip)"></div><span class="sec-lbl">Mensagem VIP 02</span><span class="sbadge" style="background:var(--vip-l);color:var(--vip);border:1px solid var(--vip-m)">03/05 Dom · 10h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">03/05 · 10h</span><span class="pill pvip">Conversão</span><span class="pill ps1">Kit + Sacola</span></div>
+        <div class="ttitle">Oferta dos Kits para o grupo — com link direto</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="camadas">
+        <div class="camada-item"><div class="camada-label">Tema</div><div class="camada-val">Oferta</div></div>
+        <div class="camada-item"><div class="camada-label">Tipo</div><div class="camada-val">Aviso exclusivo</div></div>
+        <div class="camada-item"><div class="camada-label">Persona</div><div class="camada-val">Prática + Econômica</div></div>
+        <div class="camada-item"><div class="camada-label">Pilar</div><div class="camada-val">Benefício direto + urgência de prazo</div></div>
+        <div class="camada-item"><div class="camada-label">Objetivo</div><div class="camada-val">Gerar clique e primeira compra do kit</div></div>
+        <div class="camada-item"><div class="camada-label">Mídia</div><div class="camada-val">Foto do kit vestido + foto da sacola</div></div>
+      </div>
+      <div class="ebitem" style="margin-top:8px"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Kit Dia das Mães — vocês do VIP têm acesso antes de todo mundo.<br><br>✅ Blusa + Calça em linho<br>✅ Sacola de presente inclusa<br>✅ Frete grátis<br><br>Kit 1: Regata Decote V + Reta Barra Italiana<br>Kit 2: Canelada Gola + Jogger Linho<br><br>Garante o seu agora ↗ [LINK DO KIT]<br><br>Qualquer dúvida é só falar aqui 💬<div class="wa-time">10:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MSG 03 VIP -->
+  <div class="sec"><div class="sec-bar" style="background:var(--vip)"></div><span class="sec-lbl">Mensagem VIP 03</span><span class="sbadge" style="background:var(--vip-l);color:var(--vip);border:1px solid var(--vip-m)">05/05 Ter · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">05/05 · 19h</span><span class="pill pvip">Relacionamento</span><span class="pill pgray">Interação</span></div>
+        <div class="ttitle">Pergunta de interação — qual kit o grupo escolheria</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="camadas">
+        <div class="camada-item"><div class="camada-label">Tema</div><div class="camada-val">Relacionamento / Engajamento</div></div>
+        <div class="camada-item"><div class="camada-label">Tipo</div><div class="camada-val">Pergunta direta — gera resposta</div></div>
+        <div class="camada-item"><div class="camada-label">Objetivo</div><div class="camada-val">Aumentar engajamento + colher preferência para uso futuro</div></div>
+        <div class="camada-item"><div class="camada-label">Mídia</div><div class="camada-val">Imagem dos dois kits com numeração clara (Kit 1 / Kit 2)</div></div>
+      </div>
+      <div class="ebitem" style="margin-top:8px"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Rindo aqui com a dúvida que todo mundo está tendo 😄<br><br>Kit 1 ou Kit 2?<br><br>A gente quer saber qual é o favorito do grupo. Responde aqui 👇<div class="wa-time">19:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MSG 04 VIP -->
+  <div class="sec"><div class="sec-bar" style="background:var(--vip)"></div><span class="sec-lbl">Mensagem VIP 04</span><span class="sbadge" style="background:#FEF0EF;color:#B52C1E;border:1px solid #F4BFBB">06/05 Qua · 10h — SEDEX</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">06/05 · 10h</span><span class="pill pred">Urgência logística</span></div>
+        <div class="ttitle">SEDEX Grátis avisado com prioridade para o grupo</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Aviso importante para quem mora no Sul ou Sudeste 🚚<br><br>A partir de hoje, por 3 dias, o SEDEX é por nossa conta — e o pedido chega antes do Dia das Mães.<br><br>Quem ainda não garantiu o kit, esse é o momento certo.<br><br>↗ [LINK DO KIT]<div class="wa-time">10:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MSG 05 VIP -->
+  <div class="sec"><div class="sec-bar" style="background:var(--vip)"></div><span class="sec-lbl">Mensagem VIP 05</span><span class="sbadge" style="background:var(--vip-l);color:var(--vip);border:1px solid var(--vip-m)">07/05 Qui · 19h</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">07/05 · 19h</span><span class="pill pvip">Prova Social</span></div>
+        <div class="ttitle">Depoimentos das primeiras compras do kit</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="camadas">
+        <div class="camada-item"><div class="camada-label">Tema</div><div class="camada-val">Prova Social</div></div>
+        <div class="camada-item"><div class="camada-label">Objetivo</div><div class="camada-val">Converter inseguros com validação de pares</div></div>
+        <div class="camada-item"><div class="camada-label">Mídia</div><div class="camada-val">Print de depoimento real ou foto de cliente (com autorização)</div></div>
+      </div>
+      <div class="ebitem" style="margin-top:8px"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Olha o feedback de quem já recebeu o kit 🥹<br><br>[COLAR DEPOIMENTO REAL AQUI — pedir autorização antes]<br><br>Ainda dá tempo de garantir o seu com sacola de presente inclusa ↗ [LINK]<div class="wa-time">19:00 ✓✓</div></div>
+      </div>
+      <div class="ebitem"><div class="eblbl"><span class="ebico">⚠️</span>Operacional</div><div class="ebcont">Reunir depoimentos reais antes de 07/05. Pode ser via DM do Instagram ou retorno de clientes pelo WhatsApp. <strong>Sempre pedir autorização antes de usar.</strong></div></div>
+    </div>
+  </div>
+
+  <!-- MSG 06, 07, 08 VIP condensadas -->
+  <div class="sec"><div class="sec-bar" style="background:var(--vip)"></div><span class="sec-lbl">Mensagens VIP 06, 07 e 08</span></div>
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">08/05 · 10h</span><span class="tbadge">09/05 · 12h</span><span class="tbadge">10/05 · 10h</span></div>
+        <div class="ttitle">Last call SEDEX · Last call geral · Celebração Dia das Mães</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebgrid">
+        <div class="ebitem"><div class="eblbl">08/05 · 10h · Last Call SEDEX</div>
+          <div class="wa-msg" style="font-size:.77rem">Hoje é o último dia do SEDEX grátis para Sul e Sudeste 🚚<br><br>Quem garantir até hoje, pedido chega antes do domingo.<br>↗ [LINK]<div class="wa-time" style="font-size:.6rem">10:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl">09/05 · 12h · Last Call Geral</div>
+          <div class="wa-msg" style="font-size:.77rem">Amanhã é o Dia das Mães. 💐<br><br>A condição especial dos kits encerra hoje à meia-noite. Quem ainda não garantiu — esse é o momento.<br><br>↗ [LINK]<div class="wa-time" style="font-size:.6rem">12:00 ✓✓</div></div>
+        </div>
+        <div class="ebitem"><div class="eblbl">10/05 · 10h · Celebração — SEM OFERTA</div>
+          <div class="wa-msg" style="font-size:.77rem">Feliz Dia das Mães para cada uma de vocês 🌸<br><br>Para a mulher que cuida de tudo — e ainda encontra tempo para cuidar de si.<br><br>Obrigada por fazer parte da Villa Veneza.</div>
+          <div style="font-size:.72rem;color:var(--muted);margin-top:.4rem">⚠️ Nenhum link, nenhum produto, nenhuma oferta hoje.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ VIP S2 ═══ -->
+<div id="panel-vip-s2" class="panel">
+  <div class="intro vip-top">
+    <div class="ititle">Grupo VIP · Semana 2 · 11 a 15/05 · Reativação · 4 mensagens</div>
+    <div class="ibody">Semana mais leve — foco em reconexão e relacionamento. <strong>Não espelhar os disparos da Martz no grupo VIP.</strong> O grupo tem um tom diferente: mais conversa, menos aviso. A oferta de frete grátis pode ser mencionada, mas não como o único motivo das mensagens.</div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">11/05 · 20h</span><span class="pill pvip">Relacionamento</span></div>
+        <div class="ttitle">Reabertura do grupo após Dia das Mães — tom de voltou o dia a dia</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">E então — o Dia das Mães foi especial? 🌸<br><br>A gente adorou ver as fotos de vocês por aqui. A semana foi intensa — e a gente voltou com novidades fresquinhas.<br><br>E essa semana o frete é por nossa conta, sem mínimo. Só pra vocês do grupo ficarem sabendo antes. 🌿<div class="wa-time">20:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">12/05 · 19h</span><span class="pill pvip">Educação</span></div>
+        <div class="ttitle">Dica de styling — como montar 5 looks com 2 peças</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Dica de styling que a gente usa bastante aqui 👗<br><br>Duas peças que combinam = pelo menos 5 looks diferentes.<br><br>Calça Reta Barra + qualquer blusa mais solta → look de trabalho<br>Calça Reta Barra + blusa tucada → look jantar<br>Jogger Linho + blusa regata → look passeio<br>Jogger Linho + blazer + sandália → look trabalho descontraído<br>Qualquer das duas + casaco longo → look outono elegante<br><br>Guarda-roupa cápsula funciona assim 🌿<div class="wa-time">19:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">13/05 · 20h</span><span class="pill pvip">Prova Social</span></div>
+        <div class="ttitle">Repost de clientes usando as peças — UGC do grupo</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Eu amo quando vocês mandam foto 🥹<br><br>[FOTO DA CLIENTE — com autorização]<br><br>Olha esse look perfeito. Esse é exatamente o motivo de a gente fazer o que faz.<br><br>Frete grátis ainda ativo essa semana pra quem quiser renovar alguma peça ↗ [LINK]<div class="wa-time">20:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">15/05 · 12h</span><span class="pill pvip">Conversão</span><span class="pill pred">Last call frete</span></div>
+        <div class="ttitle">Último dia do frete grátis — aviso direto</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Hoje é o último dia do frete grátis sem mínimo 🌿<br><br>Depois volta ao normal. Quem estava de olho em alguma peça — esse é o momento.<br><br>↗ [LINK LOJA]<div class="wa-time">12:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ VIP S3 ═══ -->
+<div id="panel-vip-s3" class="panel">
+  <div class="intro vip-top">
+    <div class="ititle">Grupo VIP · S3A PIX Day + S3B Kits Blusas · 9 mensagens</div>
+    <div class="ibody">Fase mais movimentada do grupo em volume. <strong>PIX Day (4 mensagens):</strong> aquecimento energético + conversão. <strong>Kits Blusas (5 mensagens):</strong> teaser → revelação → venda. Manter a regra: nunca duas mensagens de oferta seguidas — sempre intercalar com relacionamento ou prova social.</div>
+  </div>
+
+  <div class="ch-divider"><div class="ch-icon" style="background:var(--s3a-l);color:var(--s3a)">💳</div><div><div class="ch-title" style="font-size:1rem">PIX Day · 16 a 19/05 · 4 mensagens</div></div></div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">16/05 · 20h</span><span class="pill ps3a">Pré-aquecimento</span></div>
+        <div class="ttitle">Teaser do PIX Day para o grupo</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Gente, amanhã a gente tem uma condição especial para quem paga com PIX 💳<br><br>Vocês do grupo ficam sabendo primeiro. Coloca o lembrete.<div class="wa-time">20:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">17/05 · 10h</span><span class="pill ps3a">Abertura PIX Day</span></div>
+        <div class="ttitle">PIX Day abriu — revelar a condição para o grupo</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem — confirmar [benefício] antes</div>
+        <div class="wa-msg">Abriu! 🔥<br><br>PIX Day — por 3 dias, quem pagar com PIX tem [BENEFÍCIO — confirmar com equipe].<br><br>PIX confirma na hora, entrega mais rápida.<br><br>Aproveita ↗ [LINK]<div class="wa-time">10:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">18/05 · 20h</span><span class="pill pvip">Prova Social</span></div>
+        <div class="ttitle">Compartilhar primeiras compras do PIX Day</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Olha a quantidade de gente que aproveitou o PIX Day ontem 👏<br><br>Ainda dá tempo — encerra amanhã à meia-noite.<br><br>↗ [LINK]<div class="wa-time">20:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">19/05 · 12h</span><span class="pill pred">Last Call PIX Day</span></div>
+        <div class="ttitle">Último dia do PIX Day — encerramento</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Hoje à meia-noite encerra o PIX Day ⚡<br><br>Quem ainda não aproveitou — última chance. PIX confirma na hora.<br><br>↗ [LINK]<div class="wa-time">12:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ch-divider"><div class="ch-icon" style="background:var(--s3b-l);color:var(--s3b)">🆕</div><div><div class="ch-title" style="font-size:1rem">Kits Blusas · 20 a 25/05 · 5 mensagens</div></div></div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">20/05 · 20h</span><span class="pill ps3b">Teaser</span></div>
+        <div class="ttitle">Teaser do lançamento — sem revelar o produto</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Amanhã tem uma novidade que nunca fizemos antes aqui na Villa Veneza 🆕<br><br>Não vou falar o que é ainda. Mas vocês do grupo vão ser as primeiras a saber.<br><br>Coloca o lembrete pra amanhã de manhã.<div class="wa-time">20:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">21/05 · 10h</span><span class="pill ps3b">Revelação</span><span class="pill pgold">Lançamento</span></div>
+        <div class="ttitle">Revelar os Kits Blusas — lançamento oficial no grupo</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem — só após revelação nas redes</div>
+        <div class="wa-msg">Chegou! Os primeiros Kits de Blusas exclusivos da Villa Veneza 🌿<br><br>Nunca tínhamos lançado isso antes. São kits prontos — duas peças que já combinam, com cara de coleção, preço de kit.<br><br>Vocês do grupo têm acesso antes de todo mundo ↗ [LINK KITS BLUSAS]<br><br>Qual vocês querem ver primeiro? Manda a dúvida aqui 💬<div class="wa-time">10:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">22/05 · 19h</span><span class="pill pvip">Relacionamento</span></div>
+        <div class="ttitle">Responder dúvidas e mostrar os looks possíveis</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Muita gente perguntando sobre os kits — adorei! 😄<br><br>Respondi as principais dúvidas aqui:<br><br>❓ Qual tamanho pedir? → O mesmo que você usa normalmente nas calças<br>❓ Lava como? → Máquina fria, não torcer, secar na sombra<br>❓ Tem mais modelos vindo? → Sim, mas por enquanto são esses dois<br><br>Mais alguma dúvida é só mandar aqui 💬<div class="wa-time">19:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">24/05 · 20h</span><span class="pill pvip">Prova Social</span></div>
+        <div class="ttitle">Primeiros depoimentos dos kits blusas</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Primeiros feedbacks dos Kits Blusas chegando 🥹<br><br>[DEPOIMENTO REAL — pedir autorização]<br><br>Isso faz todo o trabalho valer. 💚<br><br>Ainda tem disponível ↗ [LINK]<div class="wa-time">20:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ VIP S4 ═══ -->
+<div id="panel-vip-s4" class="panel">
+  <div class="intro vip-top">
+    <div class="ititle">Grupo VIP · Semana 4 · 25 a 27/05 · Kits Calças · 3 mensagens</div>
+    <div class="ibody">Últimas 3 mensagens do mês. Campanha curta e direta. <strong>Tom de curadoria</strong> — não de liquidação. O grupo já está comprador neste ponto do mês, então as mensagens podem ser mais diretas sem precisar de tanto aquecimento.</div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">25/05 · 20h</span><span class="pill ps4">Conversão</span></div>
+        <div class="ttitle">Abertura dos Kits Calças para o grupo</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Fechando maio com uma seleção especial 🔖<br><br>Kits de calças curados — a gente escolheu as combinações de cores que mais funcionam juntas. Com uma condição especial de fechamento de mês.<br><br>Só até 27/05.<br><br>↗ [LINK KITS CALÇAS]<div class="wa-time">20:00 ✓✓</div></div>
+      </div>
+      <div class="ebitem"><div class="eblbl"><span class="ebico">⚠️</span>Tom</div><div class="ebcont">Nunca usar as palavras promoção, liquidação, queima ou desconto. O grupo percebe a diferença — e o posicionamento da marca é preservado.</div></div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">26/05 · 19h</span><span class="pill pvip">Prova Social</span></div>
+        <div class="ttitle">Mostrar as combinações — styling dos kits de calças</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">O segredo do kit de calças 🌿<br><br>Quando você tem duas calças que combinam na mesma coleção, os looks multiplicam.<br><br>Calça preta + bege = 6 looks diferentes com as mesmas blusas<br><br>Você não precisa de mais roupas. Precisa das peças certas.<br><br>Ainda tem disponível ↗ [LINK]<div class="wa-time">19:00 ✓✓</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tcard">
+    <div class="thead" onclick="tog(this)">
+      <div class="tchk" onclick="chk(this,event)"></div>
+      <div class="tinfo">
+        <div class="tmeta"><span class="tbadge">27/05 · 12h</span><span class="pill pred">Last Call + Encerramento</span></div>
+        <div class="ttitle">Último dia + encerramento de maio para o grupo</div>
+        <div class="tpills"><span class="pill pvip">Grupo VIP</span></div>
+      </div>
+      <div class="tarrow">▼</div>
+    </div>
+    <div class="tbody">
+      <div class="ebitem"><div class="eblbl"><span class="ebico">💬</span>Mensagem</div>
+        <div class="wa-msg">Hoje é o último dia dos kits de calças com condição especial 🔖<br><br>Quem ainda não garantiu, é agora ou nunca ↗ [LINK]<br><br>────────<br><br>E obrigada por maio inteiro, gente.<br><br>Que mês intenso — Dia das Mães, lançamentos, novidades. Vocês tornaram tudo mais especial.<br><br>Junho chega com mais. Até lá 🌿❤️<div class="wa-time">12:00 ✓✓</div></div>
+      </div>
+      <div class="ebitem"><div class="eblbl"><span class="ebico">📌</span>Tom</div><div class="ebcont">Última mensagem do mês combina last call + encerramento emocional. Não separar em duas mensagens — o grupo fecha o mês com a mesma mensagem que converte e que agradece.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ REGRAS ═══ -->
+<div id="panel-regras" class="panel">
+  <div class="intro gold-top">
+    <div class="ititle">Regras de Operação — WhatsApp Maio 2026</div>
+    <div class="ibody">Regras para os dois canais. Leia antes de configurar qualquer campanha na Martz ou enviar qualquer mensagem no grupo VIP.</div>
+  </div>
+
+  <div class="ch-divider"><div class="ch-icon ch-wa">📱</div><div><div class="ch-title">Regras do Martz</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">1</div><div><div class="rule-title">Personalização [Nome] — nunca disparar sem verificar</div><div class="rule-body">Antes de qualquer campanha, verificar se o campo [Nome] está mapeado corretamente na Martz. <strong>Um disparo com "[Nome]" visível para toda a base gera descadastros imediatos.</strong> Fazer teste com 2–3 contatos antes do disparo em massa.</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">2</div><div><div class="rule-title">Placeholder do PIX Day — substituir antes de agendar</div><div class="rule-body">As campanhas 08, 09 e as mensagens VIP do PIX Day têm [BENEFÍCIO — confirmar com equipe] como placeholder. <strong>Nunca agendar sem substituir pelo benefício real.</strong> Confirmar com a equipe com pelo menos 1 dia de antecedência.</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">3</div><div><div class="rule-title">Exclusão de convertidos — sempre configurar</div><div class="rule-body">Em todas as campanhas de reforço e last call, excluir quem já comprou na mesma semana. Receber uma mensagem de urgência de algo que você já comprou é uma experiência negativa que gera descadastro.</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">4</div><div><div class="rule-title">Automações — verificar antes de 01/05</div><div class="rule-body">Confirmar que as 3 automações (carrinho abandonado, aniversário, pós-compra D7) estão ativas e funcionando. <strong>Prioridade: carrinho abandonado — estava inativo em abril e representa o maior potencial de recuperação de receita.</strong></div></div></div>
+
+  <div class="rule-card"><div class="rule-num">5</div><div><div class="rule-title">SEDEX grátis — confirmar prazos com operações</div><div class="rule-body">Antes das campanhas 03 e da mensagem VIP do dia 06/05, confirmar com a equipe de operações os prazos reais de entrega por estado. <strong>Nunca prometer prazo sem confirmação.</strong></div></div></div>
+
+  <div class="ch-divider"><div class="ch-icon ch-vip">👑</div><div><div class="ch-title">Regras do Grupo VIP</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">6</div><div><div class="rule-title">Nunca repetir tema consecutivo</div><div class="rule-body">A regra de intercalação é inviolável. <strong>Nunca duas mensagens de oferta seguidas.</strong> A sequência correta: relacionamento → oferta → prova social → oferta → relacionamento. Grupo que só oferta desgasta e perde membros.</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">7</div><div><div class="rule-title">Headline — nunca começar com saudação vazia</div><div class="rule-body">A primeira linha da mensagem é o que aparece na notificação. <strong>Proibido começar com:</strong> "Bom dia!", "Oi gente!", "Passando para avisar", "Tem novidade!". Começar sempre com o gancho real: a dor, o benefício, a curiosidade ou a exclusividade.</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">8</div><div><div class="rule-title">Mensagem de oferta sempre precedida de aquecimento</div><div class="rule-body">Toda mensagem de conversão (com link + CTA de compra) deve ser precedida por pelo menos 2 mensagens de aquecimento (relacionamento, bastidores, prova social ou educação). <strong>A sequência define o resultado.</strong></div></div></div>
+
+  <div class="rule-card"><div class="rule-num">9</div><div><div class="rule-title">Dia das Mães (10/05) — sem oferta no grupo</div><div class="rule-body">A mensagem do grupo em 10/05 é de celebração. Nenhum link, nenhum produto, nenhuma condição comercial. <strong>O grupo sente quando a marca se importa de verdade — e esse dia é o teste disso.</strong></div></div></div>
+
+  <div class="rule-card"><div class="rule-num">10</div><div><div class="rule-title">Tom da Semana 4 — nunca liquidação</div><div class="rule-body">Em nenhuma mensagem (Martz ou grupo VIP) da Semana 4 usar as palavras: <strong>promoção, liquidação, queima, desconto, saldão</strong>. Usar sempre: kit curado, condição especial de fechamento, combinação selecionada.</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">11</div><div><div class="rule-title">Depoimentos e UGC — autorização sempre</div><div class="rule-body">Qualquer foto, vídeo ou depoimento de cliente usado no grupo ou nas campanhas Martz exige <strong>autorização prévia e registrada.</strong> Manter um arquivo com as autorizações recebidas.</div></div></div>
+
+  <div class="rule-card"><div class="rule-num">12</div><div><div class="rule-title">Não espelhar o copy do Martz no grupo VIP</div><div class="rule-body">Os dois canais têm o mesmo objetivo em cada semana, mas <strong>o texto nunca pode ser idêntico.</strong> O Martz é 1:1, formal e direto. O grupo VIP é coletivo, conversacional e mais próximo. Escrever as mensagens separadamente.</div></div></div>
+</div>
+
+</div>
+
+<div class="footer">Villa Veneza · CRM Manager · WhatsApp Martz + Grupo VIP · Maio 2026 · Documento interno</div>
+
+<script>
+function showTab(id,btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nbtn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('panel-'+id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function tog(h){
+  const b=h.nextElementSibling;
+  const a=h.querySelector('.tarrow');
+  const o=b.classList.contains('open');
+  b.classList.toggle('open',!o);
+  a.classList.toggle('open',!o);
+}
+function chk(el,ev){
+  ev.stopPropagation();
+  el.classList.toggle('done');
+  el.closest('.tcard').style.opacity=el.classList.contains('done')?'.5':'1';
+}
+</script>
+</body>
+</html>
